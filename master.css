@@ -1,0 +1,22 @@
+*.default {
+  font-family:Times New Roman, Georgia, Sans-Serif;
+  background-color: #455357;
+}
+
+#header {
+    text-align: center;
+    font-size: 30px;
+    
+}
+
+nav {
+  text-align: center;
+  margin:20px;
+}
+
+button {
+  align-content: center;
+}
+p {
+  text-indent:24px;
+}
